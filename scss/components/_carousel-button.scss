@@ -1,0 +1,22 @@
+.carousel-button {
+    justify-content: center;
+    align-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: transparent;
+    border: 1px solid var(--color-primary-darc);
+    cursor: pointer;
+    flex-shrink: 0;
+    fill: var(--color-primary-darc);
+
+    &:hover {
+        background-color: var(--color-primary-darc);
+        fill: var(--color-primary-light);
+    }
+    
+    &.next {
+        transform: rotate(180deg);
+    }
+}
+

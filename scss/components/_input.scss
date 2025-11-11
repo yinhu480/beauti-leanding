@@ -1,0 +1,18 @@
+.input {
+    width: 100%;
+    padding: 18px 33px;
+    border: 1px solid var(--color-brand-darc);
+    border-radius: 32px;
+    background: transparent;
+    color: var(--color-primary-light);
+    font-size: 16px;
+
+    &::placeholder {
+        color: var(--color-primary-light);
+    }
+
+    &:focus {
+        outline: none;
+        background: var(--color-brand-darc);
+    }
+}

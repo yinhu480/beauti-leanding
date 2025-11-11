@@ -1,0 +1,33 @@
+.contacts-section{
+    &__container {
+        display: flex;
+        gap: 32px;
+        align-items: stretch;
+        flex-direction: column-reverse;
+
+        @media screen and (min-width: $bp-tablet) {
+                flex-direction: row;
+                gap: 32px;
+                padding:0 93px ;
+            }
+    }
+    
+   &__map {
+    flex-shrink: 0;
+    height: 176px;
+    margin: 0 -24px;
+    border-radius: 16px;
+    border: none;
+
+    @media screen and (min-width: $bp-tablet) {
+      margin: auto;
+      width: 320px;
+      height: 500px;
+    }
+
+    @media screen and (min-width: $bp-desktop) {
+      width: 605px;
+      height: 481px;
+    }
+  }
+}

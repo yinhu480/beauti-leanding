@@ -1,0 +1,39 @@
+*,
+::after,
+::before {
+    box-sizing: border-box;
+}
+
+body {
+    color: var(--color-primary-darc);
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 1;
+    margin: 0;
+}
+
+ul {
+    list-style-type: none;
+    padding-inline-start: 0px;
+}
+li{
+    list-style: none;
+}
+a {
+    display: inline-block;
+}
+
+address {
+    font-style: normal;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    margin-top: 0;
+}

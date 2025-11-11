@@ -1,0 +1,18 @@
+.contacts-form{
+    background: var(--color-primary-darc);
+    color: var(--color-primary-light);
+    border-radius: 48px;
+    padding: 48px 56px;
+    &__field {
+        margin-bottom: 24px;
+    }
+
+    &__button {
+        display: block;
+        margin: 0 auto 16px;
+       &:hover{
+        color: var(--color-primary-light);
+       }
+    }
+        
+}

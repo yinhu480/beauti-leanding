@@ -1,0 +1,109 @@
+.footer {
+    background-image: url("../img/footer.jpg");
+    position: relative;
+    padding: 56px 0;
+    color: var(--color-primary-light);
+
+    &::after {
+        display: none;
+        @media screen and (min-width: $bp-tablet) {
+            position: absolute;
+            bottom: 0;
+            background-repeat: no-repeat;
+            content: "";
+            display: block;
+            /* left: 0; */
+            right: 0;
+            width: 247px;
+            height: 152px;
+            background-image: url("../img/footer-decor-bottles.png")
+        }
+    }
+
+    &__container {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        
+        @media screen and (min-width: $bp-tablet) {
+            flex-direction: row;
+        }
+    }
+    &__nav,
+    &__address{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+
+@media screen and (min-width: $bp-tablet) {
+        display: flex;
+        flex-direction: row;
+        flex-basis: 50%;
+    }
+       
+       
+    }
+    &__address-list{
+        display: none;
+        @media screen and (min-width: $bp-tablet) {
+            display: block;
+        }
+
+    }
+
+    &__logo,
+    &__menu,
+    &__contacts,
+    &__socials{
+        flex-grow: 1; 
+        gap: 8px;
+    }
+
+    &__contacts,
+    &__address-info {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    &__address-link,
+    &__link {
+    padding-bottom: 16px;
+        font-size: 16px;
+        display: flex;
+        color: var(--color-primary-light);
+        justify-content: center;
+@media screen and (min-width: $bp-tablet) {
+       justify-content: flex-start;
+    }
+    }
+
+    &__address-link {
+        text-decoration: none;
+        display: none;
+        @media screen and (min-width: $bp-tablet) {
+            text-decoration: none;
+            display: block;
+            }
+    }
+
+    &__socials {
+        display: flex;
+        @media screen and (min-width: $bp-tablet) {
+    padding-left: 40px;
+            }
+       
+    }
+
+    &__socials-icon {
+        fill: var(--color-primary-light);
+    }
+    &__address-copyright {
+     color: var(--color-brand-darc);
+     font-size: 14px;
+    }
+}
+
+
+
+
+

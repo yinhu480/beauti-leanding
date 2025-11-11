@@ -1,0 +1,24 @@
+.procedures-section{
+    &__container {
+        display: flex;
+        align-items: center;
+    }
+
+    &__list {
+        display: flex;
+        gap: 16px;
+        padding: 24px;
+        flex-grow: 1;
+
+    }
+    &__button{
+        display: none;
+        @media screen and (min-width: $bp-tablet) {
+            display: flex;
+        }
+    }
+
+   
+}
+
+

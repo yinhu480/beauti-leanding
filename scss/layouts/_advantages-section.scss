@@ -1,0 +1,42 @@
+.advantages-section{
+/* background */
+
+background: linear-gradient(180deg,
+ rgba(43, 127, 255, 0.2) 40%,
+  rgba(43, 127, 255, 0) 94%, 
+rgba(43, 127, 255, 0) 100%);
+
+    &__list {
+    display: flex;
+        flex-direction: column;
+        gap: 30px;
+    
+        @media screen and (min-width: $bp-desktop) {
+            flex-direction: row;
+            flex-wrap: wrap;
+            gap: 40px 30px;
+            justify-content: space-between;
+            align-items: center;
+        }
+    }
+
+    &__item {
+        text-align: center;
+        flex: 1 1 30%;
+        background-color: var(--color-primary-light);
+        padding: 32px 24px;
+        box-shadow: 0px 4px 4px rgba(168, 198, 245, 0.38);
+        border-radius: 32px;
+    }
+   &__img {
+       margin-bottom: 8px;
+       fill: var(--color-brand-light);
+   }
+}
+
+
+
+
+
+
+

@@ -1,0 +1,11 @@
+.link {
+    text-decoration: none;
+    color: var(--color-primary-darc);
+    /* font-weight: 400; */
+
+    &:hover {
+            color: var(--color-brand-light);
+            font-weight: 700;
+        }
+}
+
